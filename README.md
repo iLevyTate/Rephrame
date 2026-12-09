@@ -10,12 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://ilevytate.github.io/Rephrame/"><img alt="Live demo" src="https://img.shields.io/badge/live-ilevytate.github.io%2FRephrame-b8552c?style=flat-square&labelColor=1a1715"></a>
+  <a href="https://rephrame.app/"><img alt="Open Rephrame at rephrame.app" src="https://img.shields.io/badge/live-rephrame.app-b8552c?style=flat-square&labelColor=1a1715"></a>
   <img alt="PWA" src="https://img.shields.io/badge/PWA-installable-1a1715?style=flat-square&labelColor=b8552c">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-1a1715?style=flat-square">
 </p>
 
 ---
+
+> [!NOTE]
+> Active development has ended. The live journal is available at [rephrame.app](https://rephrame.app). Use **Export** and **Import** in Settings to back up your journal as JSON and restore it.
 
 A single-page, offline-first cognitive behavioral therapy journal you can install
 to your home screen and run as a local, private app. No account, no server, no
@@ -138,13 +141,12 @@ don't share it over channels others can read.
 
 ## Live demo
 
-This repo is GitHub Pages-ready. To publish your own copy:
+The live app is hosted at [rephrame.app](https://rephrame.app). To publish your own copy with the included workflow:
 
-1. Push the branch to GitHub.
-2. In the repo's **Settings → Pages**, select the branch (e.g. `main`) and
-   `/ (root)` as the source.
-3. Wait ~30 seconds. The site is live at
-   `https://<your-user>.github.io/<repo>/`.
+1. Fork the repository and enable GitHub Actions in the fork.
+2. In **Settings / Pages**, select **GitHub Actions** as the source.
+3. Push to `main`. The **Deploy Pages** workflow publishes after **Smoke** passes.
+4. Open `https://<your-user>.github.io/<repo>/` after the deployment completes.
 
 That URL is a fully working PWA — installable, offline-capable, with
 service-worker auto-updates and the in-app reload banner when a new version
