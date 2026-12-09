@@ -539,7 +539,7 @@ test('a pre-v2 pairing (room without secret) is neither dialled nor accepted unt
   const L = bootDevice(broker, {
     storage: makeStorage({ rephrame_sync_enabled: '1', rephrame_sync_room: 'RFR-ZZZ-ZZZ', rephrame_peer_id_v1: 'rephrame-legacy' }),
   });
-  await sleep(30);
+  await until(() => L.hooks.connState().legacy, 'legacy pairing state loaded');
   assert.equal(peerOf(L), null, 'no peer is registered for a legacy pairing');
   assert.equal(broker.peers.size, 0);
   assert.equal(L.hooks.connState().legacy, true);
